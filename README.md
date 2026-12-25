@@ -16,6 +16,8 @@ Open `index.html` in a browser. No installation is required.
 
 ## GitHub Pages
 
-The site deploys automatically from the `main` branch using GitHub Actions. The project is available at:
+For the first deployment, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. After that, pushes to `main` deploy automatically.
+
+The project is available at:
 
 https://simplylovelydev.github.io/shiftly-attendance/
